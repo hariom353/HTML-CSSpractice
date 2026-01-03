@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SignUpForm</title>
+</head>
+<body>
+    <header>
+        <h3>
+            Sign Up Form
+        </h3>
+    </header>
+    <main>
+        <form action="/action.php">
+            <input type="text" placeholder="Username">
+            <br><br>
+            <input type="password" placeholder="Password"><br>
+            <h4>Select your class</h4>
+            <label for="101">
+                <input type="radio" name="class" value="10th" id="101">Class X
+            </label>
+            <br><br>
+            <label for="102">
+                <input type="radio" name="class" value="12th" id="102">Class XII
+            </label>
+            <br>
+            <h4>Choose Subjects</h4>
+            <!-- <input type="checkbox" name="subject1" value="Maths" id="sub1" >
+            <label for="sub1">Maths</label>
+            <input type="checkbox" name="subject2" value="Science" id="sub2" >
+            <label for="sub2">Science</label>   
+            <input type="checkbox" name="subject3" value="English" id="sub3" >
+            <label for="sub3">English</label>
+            <br> -->
+            <label for="maths">
+                <input type="checkbox" value="math" name="subject1" id="101">MATH
+            </label>
+            <br><br>
+            <label for="chemistry">
+                <input type="checkbox" value="chemistry" name="subject2" id="102">CHEMISTRY
+            </label>
+            <br><br>
+            <label for="biology">
+                <input type="checkbox" value="biology" name="subject3" id="103">BIOLOGY
+            </label>
+            <br><br>
+            <label for="physics">
+                <input type="checkbox" value="physics" name="subject4" id="104">PHYSICS
+            </label>
+            <br><br>
+            <b>Select your city:</b>
+            <select name="city">
+                <option value="Delhi">DELHI</option>
+                <option value="Mumbai">MUMBAI</option>
+                <option value="Patna">PATNA</option>
+                <option value="Muzaffarpur">MUZAFFARPUR</option>
+            </select>
+            <br><br>
+            <textarea rows="5"  name="feedback" id="101" placeholder="Give your valuable feedback here"></textarea><br>
+            <input type="submit" value="Submit">
+        </form>
+    </main>
+    <nav>
+            <h4>Navigation Menu</h4>
+            <ul>
+                <li><a href="#top">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+    </nav>
+
+</body>
+</html>
