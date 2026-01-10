@@ -1,0 +1,12 @@
+div{
+    border: 2px solid black;
+    width: 200px;
+    height: 200px;
+    /* background-color: lightgrey; */
+    background-image: url("image.jpg");
+    background-size: cover;
+    position: fixed;
+    right: 0;
+    bottom: 0;
+
+}

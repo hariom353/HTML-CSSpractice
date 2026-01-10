@@ -1,0 +1,17 @@
+div{
+    
+    border: 8px solid orange;
+    border-top: 8px solid black;
+    border-radius: 50%;
+    height: 150px;
+    width: 150px;
+    text-align: center;
+    animation: myAnime 3s steps(5) infinite normal;
+}
+@keyframes myAnime{
+    from{transform: rotate(0deg);}
+    to{transform: rotate(360deg);}
+}
+/* div:hover{
+    animation: myAnime 3s ease-in-out infinite normal;
+} */
